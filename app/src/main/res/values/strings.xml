@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">VirtualPad X</string>
+    <string name="accessibility_description">Mengirim simulasi sentuhan saat tombol VirtualPad X ditekan.</string>
+</resources>
